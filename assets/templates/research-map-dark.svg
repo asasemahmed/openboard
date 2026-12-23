@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -76 768 1316" width="768" height="1316" role="img" aria-labelledby="obx1lfp1-title" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="obx1lfp1-title">research-map</title>
+<defs>
+<pattern id="obx1lfp1-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0.5H0.5V32" fill="none" stroke="#181B20" stroke-width="1"/></pattern>
+<marker id="obx1lfp1-m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1.5 1.5L9 5L1.5 8.5" fill="none" stroke="#666C76" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="obx1lfp1-m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1.5 1.5L9 5L1.5 8.5" fill="none" stroke="#9A9FA8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="obx1lfp1-m-danger" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1.5 1.5L9 5L1.5 8.5" fill="none" stroke="#FF6B5E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="obx1lfp1-m-added" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1.5 1.5L9 5L1.5 8.5" fill="none" stroke="#3DDC97" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="obx1lfp1-m-removed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1.5 1.5L9 5L1.5 8.5" fill="none" stroke="#FF6B5E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="obx1lfp1-m-updated" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1.5 1.5L9 5L1.5 8.5" fill="none" stroke="#F5B942" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="-32" y="-76" width="768" height="1316" fill="#121519"/>
+<rect x="-32" y="-76" width="768" height="1316" fill="url(#obx1lfp1-grid)"/>
+<text x="0" y="-22" font-size="18" font-weight="600" fill="#F3F1EC">research-map</text>
+<g>
+<g data-id="n_5vmlevx75a"><rect x="0" y="0" width="704" height="1208" rx="20" fill="#F3F1EC" fill-opacity="0.05" stroke="none"/><text x="16" y="25" font-size="14" font-weight="600" fill="#F3F1EC">research-map</text></g>
+<g data-id="n_fuzi2edmpq"><rect x="344" y="592" width="328" height="408" rx="20" fill="#F3F1EC" fill-opacity="0.05" stroke="none"/><text x="360" y="617" font-size="14" font-weight="600" fill="#F3F1EC">Findings</text></g>
+<g data-id="n_lrqy1oapf5"><rect x="344" y="56" width="328" height="496" rx="20" fill="#F3F1EC" fill-opacity="0.05" stroke="none"/><text x="360" y="81" font-size="14" font-weight="600" fill="#F3F1EC">Sources</text></g>
+</g>
+<g>
+<path d="M508 200L508 646.5" fill="none" stroke="#9A9FA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#obx1lfp1-m-ink)"/>
+<path d="M188 1000L188 1038.5" fill="none" stroke="#666C76" stroke-width="1.5" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#obx1lfp1-m-muted)"/>
+<path d="M508 520L508 646.5" fill="none" stroke="#9A9FA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#obx1lfp1-m-ink)"/>
+<path d="M508 968L508 996Q508 1004 500 1004L220 1004Q212 1004 212 1012L212 1038.5" fill="none" stroke="#9A9FA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#obx1lfp1-m-ink)"/>
+<path d="M508 784L508 904Q508 912 500 912L220 912Q212 912 212 920L212 1038.5" fill="none" stroke="#9A9FA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#obx1lfp1-m-ink)"/>
+<path d="M508 336L508 646.5" fill="none" stroke="#9A9FA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#obx1lfp1-m-ink)"/>
+<path d="M508 200L508 830.5" fill="none" stroke="#9A9FA8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#obx1lfp1-m-ink)"/>
+</g>
+<g>
+<g data-id="n_pg4vf9cfo1"><title>Why do trial users not convert?</title><rect x="80" y="1040" width="264" height="136" rx="10" fill="#142D3C" stroke="#1D445C" stroke-width="1"/><g transform="translate(93 1052) scale(0.875)" fill="none" stroke="#8DD8FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.75"/><path d="M6.4 6.5a1.7 1.7 0 113 1.1c-.6.5-1.4.8-1.4 1.65M8 11.25v.01"/></g><text x="113" y="1063.5" font-size="12" font-weight="600" fill="#8DD8FF">Question</text><text x="94" y="1086" font-size="15" font-weight="600" fill="#F3F1EC">Why do trial users not convert?</text><text x="94" y="1111" font-size="13" fill="#F3F1EC" fill-opacity="0.7">Example: one main question per map;…</text></g>
+<g data-id="n_t9nsykmp5f"><title>Would a longer trial help?</title><rect x="32" y="936" width="264" height="64" rx="10" fill="#142D3C" stroke="#1D445C" stroke-width="1"/><g transform="translate(45 948) scale(0.875)" fill="none" stroke="#8DD8FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.75"/><path d="M6.4 6.5a1.7 1.7 0 113 1.1c-.6.5-1.4.8-1.4 1.65M8 11.25v.01"/></g><text x="65" y="959.5" font-size="12" font-weight="600" fill="#8DD8FF">Question</text><text x="46" y="982" font-size="15" font-weight="600" fill="#F3F1EC">Would a longer trial help?</text></g>
+<g data-id="n_29tk6crvfi"><title>Funnel analytics, last 90 days</title><rect x="376" y="112" width="264" height="88" rx="10" fill="#2F2921" stroke="#473E32" stroke-width="1"/><g transform="translate(389 124) scale(0.875)" fill="none" stroke="#DECBB1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.75h5l3.5 3.5v9H4z"/><path d="M9 1.75v3.5h3.5M6 8.5h4M6 11h4"/></g><text x="409" y="135.5" font-size="12" font-weight="600" fill="#DECBB1">Doc</text><text x="390" y="158" font-size="15" font-weight="600" fill="#F3F1EC">Funnel analytics, last 90 days</text></g>
+<g data-id="n_a42frvwp8g"><title>Support tickets about the trial</title><rect x="376" y="248" width="264" height="88" rx="10" fill="#2F2921" stroke="#473E32" stroke-width="1"/><g transform="translate(389 260) scale(0.875)" fill="none" stroke="#DECBB1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.75h5l3.5 3.5v9H4z"/><path d="M9 1.75v3.5h3.5M6 8.5h4M6 11h4"/></g><text x="409" y="271.5" font-size="12" font-weight="600" fill="#DECBB1">Doc</text><text x="390" y="294" font-size="15" font-weight="600" fill="#F3F1EC">Support tickets about the trial</text></g>
+<g data-id="n_b7fqtb3sbw"><title>Setup takes longer than the trial</title><rect x="376" y="648" width="264" height="136" rx="10" fill="#342900" stroke="#4F3E00" stroke-width="1"/><g transform="translate(389 660) scale(0.875)" fill="none" stroke="#E2CE80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.75 2.75h10.5v6.5l-4 4h-6.5z"/><path d="M13.25 9.25h-4v4"/></g><text x="409" y="671.5" font-size="12" font-weight="600" fill="#E2CE80">Note</text><text x="390" y="694" font-size="15" font-weight="600" fill="#F3F1EC">Setup takes longer than the trial</text><text x="390" y="719" font-size="13" fill="#F3F1EC" fill-opacity="0.7">Example: 5 of 8 users had not finished…</text></g>
+<g data-id="n_fe5c3has9s"><title>Interviews with 8 trial users</title><rect x="376" y="384" width="264" height="136" rx="10" fill="#2F2921" stroke="#473E32" stroke-width="1"/><g transform="translate(389 396) scale(0.875)" fill="none" stroke="#DECBB1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.75h5l3.5 3.5v9H4z"/><path d="M9 1.75v3.5h3.5M6 8.5h4M6 11h4"/></g><text x="409" y="407.5" font-size="12" font-weight="600" fill="#DECBB1">Doc</text><text x="390" y="430" font-size="15" font-weight="600" fill="#F3F1EC">Interviews with 8 trial users</text><text x="390" y="455" font-size="13" fill="#F3F1EC" fill-opacity="0.7">Where the notes are, when they were t…</text></g>
+<g data-id="n_st8xf2fifa"><title>Few users leave from the pricing page</title><rect x="376" y="832" width="264" height="136" rx="10" fill="#342900" stroke="#4F3E00" stroke-width="1"/><g transform="translate(389 844) scale(0.875)" fill="none" stroke="#E2CE80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.75 2.75h10.5v6.5l-4 4h-6.5z"/><path d="M13.25 9.25h-4v4"/></g><text x="409" y="855.5" font-size="12" font-weight="600" fill="#E2CE80">Note</text><text x="390" y="878" font-size="15" font-weight="600" fill="#F3F1EC">Few users leave from the</text><text x="390" y="898" font-size="15" font-weight="600" fill="#F3F1EC">pricing page</text><text x="390" y="927" font-size="13" fill="#F3F1EC" fill-opacity="0.7">Example: 4% of exits, against 61% duri…</text></g>
+</g>
+<g>
+<rect x="469.7" y="348.8" width="76.7" height="16" rx="8" fill="#121519" fill-opacity="0.92"/>
+<text x="508" y="360.3" font-size="10.5" font-weight="600" text-anchor="middle" fill="#9A9FA8">evidence for</text>
+<rect x="469.7" y="576" width="76.7" height="16" rx="8" fill="#121519" fill-opacity="0.92"/>
+<text x="508" y="587.5" font-size="10.5" font-weight="600" text-anchor="middle" fill="#9A9FA8">evidence for</text>
+<rect x="321.7" y="996" width="76.7" height="16" rx="8" fill="#121519" fill-opacity="0.92"/>
+<text x="360" y="1007.5" font-size="10.5" font-weight="600" text-anchor="middle" fill="#9A9FA8">evidence for</text>
+<rect x="238.9" y="904" width="76.7" height="16" rx="8" fill="#121519" fill-opacity="0.92"/>
+<text x="277.2" y="915.5" font-size="10.5" font-weight="600" text-anchor="middle" fill="#9A9FA8">evidence for</text>
+<rect x="469.7" y="530.8" width="76.7" height="16" rx="8" fill="#121519" fill-opacity="0.92"/>
+<text x="508" y="542.3" font-size="10.5" font-weight="600" text-anchor="middle" fill="#9A9FA8">evidence for</text>
+<rect x="469.7" y="602.8" width="76.7" height="16" rx="8" fill="#121519" fill-opacity="0.92"/>
+<text x="508" y="614.3" font-size="10.5" font-weight="600" text-anchor="middle" fill="#9A9FA8">evidence for</text>
+</g>
+</svg>
