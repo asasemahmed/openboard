@@ -50,3 +50,75 @@ openboard template add ../shared/team-retro.board.json --dry-run
 ## For agents
 
 Agents list and apply templates with [`board_template`](tools.md#board_template), and `board_create` takes a `template` too. An agent's template is a batch like any other: under the default policy it lands at once on an empty board or in its own area, and it is held for review when it changes what people made. The server instructions and the agent guides suggest starting a new board or area from a template when one fits.
+
+## Template previews
+
+### feature-plan
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/feature-plan-dark.svg">
+  <img alt="feature-plan template board" src="../assets/templates/feature-plan-light.svg">
+</picture>
+
+### architecture-map
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/architecture-map-dark.svg">
+  <img alt="architecture-map template board" src="../assets/templates/architecture-map-light.svg">
+</picture>
+
+### release-plan
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/release-plan-dark.svg">
+  <img alt="release-plan template board" src="../assets/templates/release-plan-light.svg">
+</picture>
+
+### incident-review
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/incident-review-dark.svg">
+  <img alt="incident-review template board" src="../assets/templates/incident-review-light.svg">
+</picture>
+
+### decision-record
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/decision-record-dark.svg">
+  <img alt="decision-record template board" src="../assets/templates/decision-record-light.svg">
+</picture>
+
+### research-map
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/research-map-dark.svg">
+  <img alt="research-map template board" src="../assets/templates/research-map-light.svg">
+</picture>
+
+### kanban
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/kanban-dark.svg">
+  <img alt="kanban template board" src="../assets/templates/kanban-light.svg">
+</picture>
+
+### agent-team
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/templates/agent-team-dark.svg">
+  <img alt="agent-team template board" src="../assets/templates/agent-team-light.svg">
+</picture>
+
+To regenerate from the repository root after building, initialize a temporary project and run these commands for each template id:
+
+```bash
+pnpm build
+mkdir -p /tmp/openboard-previews
+node packages/cli/dist/bin.js init --root /tmp/openboard-previews
+for id in feature-plan architecture-map release-plan incident-review decision-record research-map kanban agent-team; do
+  node packages/cli/dist/bin.js new "$id" --id "$id" --template "$id" --root /tmp/openboard-previews
+  for theme in light dark; do
+    node packages/cli/dist/bin.js export "$id" --root /tmp/openboard-previews --format svg --theme "$theme" --out "assets/templates/$id-$theme.svg"
+  done
+done
+```
