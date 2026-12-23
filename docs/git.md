@@ -59,6 +59,24 @@ Because the merged board is valid and nothing was lost, the driver lets git fini
 
 The report file is in `.openboard/.local/`, which git ignores.
 
+## A merge with a conflicting title
+
+Start with this board:
+
+![Original feature board](../assets/git-merge/base.svg)
+
+On one branch Ada renames the frame to “Feature (batched)”; on the other Ben renames it to “Feature (streaming)”. Both edit the same title:
+
+| Ours | Theirs |
+| --- | --- |
+| ![Batched title](../assets/git-merge/ours.svg) | ![Streaming title](../assets/git-merge/theirs.svg) |
+
+The default driver keeps ours. The merged board remains valid and the decision is reported on stderr and in `.openboard/.local/last-merge.txt`. Review the report and edit the title if the other choice was intended. With `--prefer theirs` the other title wins; `--strict` makes git stop for review.
+
+![Merged board with the title from ours](../assets/git-merge/merged.svg)
+
+Changes to different fields or nodes are retained together. To reproduce, create a board with `openboard new`, export each version with `openboard export <id> --format svg --theme light --out <file>`, and run `openboard merge-driver base.json ours.json theirs.json .openboard/main.board.json`. The driver writes the merged result to `ours.json`.
+
 ## Readable diffs
 
 With `--diff`, `git diff`, `git show` and `git log -p` show a board as text instead of JSON: its outline, then every node in full, as an agent reads it.
