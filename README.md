@@ -254,6 +254,8 @@ To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
 | Guide                                          | What it covers                                                               |
 | ---------------------------------------------- | ---------------------------------------------------------------------------- |
+| [FAQ](docs/faq.md)                            | Common questions about local use, agents and sharing                          |
+| [FAQ](docs/faq.md)                            | Common questions about local use, agents and sharing                          |
 | [Getting started](docs/getting-started.md)     | Build, start, connect, first prompts                                         |
 | [How agents work with a board](docs/agents.md) | Reads, writes, selection, review, undo, comments, questions, identity, trust |
 | [Tool reference](docs/tools.md)                | Every tool, operation, validation error, and type                            |
